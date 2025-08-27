@@ -1,0 +1,20 @@
+{
+  "name": "sub-landing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bazilsafronov/sub-landing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bazilsafronov/sub-landing/issues"
+  },
+  "homepage": "https://github.com/bazilsafronov/sub-landing#readme"
+}
